@@ -5,6 +5,7 @@
 * [ ] `ellipsis` and `ignoreWhitespace` matching options
 * [ ] `Parser.parse()` should return a new document every time
 * [ ] `wait(emitter, "event")` to e.g. allow waiting for streams
+* [ ] `expect` option to end an async example when a string or regexp is matched in the output
 * [ ] `resultName` option (default `"_"`) to record result of an example
 * [ ] Support trapping unhandled errors via domains
 
@@ -18,8 +19,7 @@
   * string-or-function `before` and `after` hooks?
   * a `waitFor` expression?
   * auto-detect via `_`/result?  (would only work *well* for promises; stream detection could be funky)
-  * a `watchFor` string or regex to detect in the output?
-  * `wait(predicateString)`?
+  * `wait(string)` as a predicate string to eval instead of a function?
   * a `doneName` to check for use of, so `wait()` needn't be called?
   * Some kind of idle detection or async activity monitoring (e.g. via `addAsyncListener()`)
 
