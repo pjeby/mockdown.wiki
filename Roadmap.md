@@ -3,7 +3,7 @@
 ### 0.3.0
 
 * [ ] `ellipsis` and `ignoreWhitespace` matching options
-* [ ] `Parser.parse()` should return a new document every time
+* [x] `Parser.parse()` should return a new document every time
 * [ ] `wait(emitter, "event")` to e.g. allow waiting for streams
 * [ ] `expect` option to end an async example when a string or regexp is matched in the output
 * [ ] `resultName` option (default `"_"`) to record result of an example
