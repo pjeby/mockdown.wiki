@@ -2,6 +2,7 @@
 
 ### 0.3.0
 
+* [ ] Fix `SyntaxError` not showing the actual error location
 * [ ] `ellipsis` and `ignoreWhitespace` matching options
 * [x] `Parser.parse()` should return a new document every time
 * [ ] `wait(emitter, "event")` to e.g. allow waiting for streams
