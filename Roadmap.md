@@ -2,16 +2,17 @@
 
 ### 0.3.0
 
-* [ ] Fix `SyntaxError` not showing the actual error location (maybe in `mock-globals`?)
-* [ ] `ellipsis` and `ignoreWhitespace` matching options
+* [x] Fix `SyntaxError` not showing the actual error location (maybe in `mock-globals`?)
 * [x] `Parser.parse()` should return a new document every time
-* [ ] `wait(emitter, "event")` to e.g. allow waiting for streams
 * [ ] `expect` option to end an async example when a string or regexp is matched in the output
 * [ ] `resultName` option (default `"_"`) to record result of an example
-* [ ] Support JS+gnode and CS+gnode engines
+* [ ] `showSource` option to display (compiled) source code as part of error messages
 
 ### 0.4.0
 
+* [ ] `ellipsis` and `ignoreWhitespace` matching options
+* [ ] `wait(emitter, "event")` to e.g. allow waiting for streams
+* [ ] Support JS+gnode and CS+gnode engines
 * [ ] Support trapping unhandled errors via domains
 * [ ] demo/test multiple languages in README, or a separate piece of documentation 
 * [ ] Try narrative series in Babel and CS to see how compilation holds up
