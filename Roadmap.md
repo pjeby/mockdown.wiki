@@ -9,17 +9,21 @@
 ### 0.4.0
 
 * [x] `showCompiled` option to display (compiled) source code as part of error messages
-* [ ] `resultName` option (default `"_"`) to record result of an example
 * [ ] `ellipsis` and `ignoreWhitespace` matching options
-* [ ] `wait(emitter, "event")` to e.g. allow waiting for streams
-* [ ] Support JS+gnode and CS+gnode engines
 * [ ] Support trapping unhandled errors via domains
+* [ ] `wait(emitter, "event")` to e.g. allow waiting for streams
+* [ ] Mocha command-line support, i.e. `mockdown` as a mocha "interface"
 
 ### 0.5.0
 
+* [ ] Proper API docs for engine creation
+* [ ] Support JS+gnode and CS+gnode engines
 * [ ] demo/test multiple languages in README, or a separate piece of documentation 
 * [ ] Try narrative series in Babel and CS to see how compilation holds up
-* [ ] Proper API docs for engine creation
+
+### 0.6.0 ???
+
+* [ ] `resultName` option (default `"_"`) to record result of an example
 * [ ] Some way to hide a `wait()` outside the actual example, e.g. via one or more of the following:
   * string-or-function `before` and `after` hooks?
   * a `waitFor` expression?
@@ -27,4 +31,3 @@
   * `wait(string)` as a predicate string to eval instead of a function?
   * a `doneName` to check for use of, so `wait()` needn't be called?
   * Some kind of idle detection or async activity monitoring (e.g. via `addAsyncListener()`)
-* [ ] Mocha command-line support, i.e. `mockdown` as a mocha "interface"
