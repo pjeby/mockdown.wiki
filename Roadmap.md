@@ -8,8 +8,8 @@
 
 ### 0.4.0
 
+* [x] `showCompiled` option to display (compiled) source code as part of error messages
 * [ ] `resultName` option (default `"_"`) to record result of an example
-* [ ] `showSource` option to display (compiled) source code as part of error messages
 * [ ] `ellipsis` and `ignoreWhitespace` matching options
 * [ ] `wait(emitter, "event")` to e.g. allow waiting for streams
 * [ ] Support JS+gnode and CS+gnode engines
