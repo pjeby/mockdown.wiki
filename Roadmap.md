@@ -9,6 +9,7 @@
 ### 0.4.0
 
 * [x] `showCompiled` option to display (compiled) source code as part of error messages
+* [x] source code line numbers in error messages
 * [ ] `ellipsis` and `ignoreWhitespace` matching options
 * [ ] Support trapping unhandled errors via domains
 * [ ] `wait(emitter, "event")` to e.g. allow waiting for streams
